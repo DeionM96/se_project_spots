@@ -39,7 +39,7 @@
 .card__like-button {
   background-image: url(../images/spots-images/heart.svg);
   background-repeat: no-repeat;
-  width: 20px;
+  width: 23px;
   height: 23px;
   border: none;
   background-color: transparent;
@@ -81,7 +81,7 @@
     text-overflow: ellipsis; /* Ensures ellipsis is shown */
   }
   .card__like-button {
-    width: 20px;
+    width: 23px;
     height: 18px;
   }
 }

@@ -1,11 +1,9 @@
-/*add correct fonts styles for everything*/
-/*responsive design*/
 .modal {
   visibility: hidden;
   opacity: 0;
   transition:
-    0.3s ease,
-    0.3s linear;
+    visibility 0.3s ease,
+    opacity 0.3s linear;
   background-color: #00000050;
   position: fixed;
   top: 0;
@@ -21,7 +19,6 @@
 .modal_is-opened {
   visibility: visible;
   opacity: 1;
-  transition: transform 0.5s ease-in;
 }
 .modal__container {
   max-width: 730px;
@@ -58,7 +55,7 @@
   color: #212121;
   margin: 0;
   padding: 22px 0px 12px;
-  font-size: 20px;
+  font-size: 32px;
   font-weight: 500;
   font-family: "Poppins", Arial, sans-serif;
   line-height: 1;
@@ -70,6 +67,7 @@
 .modal__label {
   display: flex;
   flex-direction: column;
+  font-size: 16px;
   margin: 0 0 32px;
   font-weight: 500;
   font-family: "Poppins", Arial, sans-serif;
@@ -84,6 +82,9 @@
   font-family: "Poppins", Arial, sans-serif;
   box-sizing: border-box;
   border: 1px solid rgba(33, 33, 33, 0.4);
+}
+.modal__input:hover {
+  border-color: #000;
 }
 .modal__input::placeholder {
   color: #2121214d;
@@ -160,6 +161,7 @@
     border: 1px solid rgba(33, 33, 33 0.4);
     border-radius: 8px;
   }
+
   .modal__input::placeholder {
     color: #2121214d;
   }

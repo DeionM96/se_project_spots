@@ -38,7 +38,7 @@ document.addEventListener("click", function (evt) {
     const modal = document.querySelector(targetSelector);
 
     if (modal) {
-      modal.classList.add("modal_is-opened");
+      openModal(modal);
 
       // If the opened modal is the profile editor, auto-fill current info into fields
       if (targetSelector === "#edit-profile-modal") {
@@ -55,7 +55,7 @@ document.addEventListener("click", function (evt) {
     // Find the opened parent modal overlay container and close it
     const modal = evt.target.closest(".modal_is-opened");
     if (modal) {
-      modal.classList.remove("modal_is-opened");
+      closeModal(modal);
     }
   }
 });
@@ -66,17 +66,8 @@ window.addEventListener("keydown", function (evt) {
     // Select all currently open modals on the page and close them
     const openedModals = document.querySelectorAll(".modal_is-opened");
     openedModals.forEach(function (modal) {
-      modal.classList.remove("modal_is-opened");
+      closeModal(modal);
     });
-    if (closeBtn || isBackdropClick) {
-      // If a close button was clicked, find its parent modal. Otherwise, use the clicked overlay itself.
-      const modal = closeBtn
-        ? evt.target.closest(".modal_is-opened")
-        : evt.target;
-      if (modal) {
-        modal.classList.remove("modal_is-opened");
-      }
-    }
   }
 });
 
@@ -88,7 +79,7 @@ function handleProfileFormSubmit(evt) {
   profileNameElement.textContent = editProfileNameInput.value;
   profileDescriptionElement.textContent = editProfileDescriptionInput.value;
   //this line below: Close the modal after the data is successfully updated
-  editProfileModal.classList.remove("modal_is-opened");
+  closeModal(modal);
 }
 // This function handles the new post form submission
 function handleNewPostFormSubmit(evt) {
@@ -104,7 +95,15 @@ function handleNewPostFormSubmit(evt) {
   newPostForm.reset();
 
   // Close the new post modal
-  newPostModal.classList.remove("modal_is-opened");
+  closeModal(modal);
+}
+
+function openModal(modal) {
+  modal.classList.add("modal_is-opened");
+}
+
+function closeModal(modal) {
+  modal.classList.remove("modal_is-opened");
 }
 //this line below: this is the submittion listener and calls the handleprofileformsubmit.
 editProfileForm.addEventListener("submit", handleProfileFormSubmit);
