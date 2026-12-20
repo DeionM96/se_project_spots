@@ -119,6 +119,7 @@
   }
   .profile__column {
     margin: 0 0 20px;
+    align-items: center;
   }
   .profile__description {
     margin: 0 0 32px;
@@ -131,6 +132,7 @@
     max-width: 288px;
   }
   .profile__edit-button {
+    width: unset;
     background-color: transparent;
     color: #212121;
     margin: 0 0 30px;

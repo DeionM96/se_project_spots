@@ -32,7 +32,8 @@
   font-family: "Poppins", Arial, san-serif;
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 1; /* Limits the text to 1 lines */
+  -webkit-line-clamp: 1; /* Limits the text to 1 line */
+  line-clamp: 1;
   overflow: hidden;
   text-overflow: ellipsis; /* Ensures ellipsis is shown */
 }
@@ -76,7 +77,8 @@
     white-space: nowrap;
     display: -webkit-box;
     -webkit-box-orient: vertical;
-    -webkit-line-clamp: 1; /* Limits the text to 1 lines */
+    -webkit-line-clamp: 1; /* Limits the text to 1 line */
+    line-clamp: 1;
     overflow: hidden;
     text-overflow: ellipsis; /* Ensures ellipsis is shown */
   }

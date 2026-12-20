@@ -79,7 +79,7 @@ function handleProfileFormSubmit(evt) {
   profileNameElement.textContent = editProfileNameInput.value;
   profileDescriptionElement.textContent = editProfileDescriptionInput.value;
   //this line below: Close the modal after the data is successfully updated
-  closeModal(modal);
+  closeModal(editProfileModal);
 }
 // This function handles the new post form submission
 function handleNewPostFormSubmit(evt) {
@@ -95,7 +95,7 @@ function handleNewPostFormSubmit(evt) {
   newPostForm.reset();
 
   // Close the new post modal
-  closeModal(modal);
+  closeModal(newPostModal);
 }
 
 function openModal(modal) {
